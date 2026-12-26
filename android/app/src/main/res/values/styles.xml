@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.PixelCore" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/pixelcore_bg</item>
+        <item name="android:colorBackground">@color/pixelcore_bg</item>
+        <item name="android:statusBarColor">@color/pixelcore_bg</item>
+        <item name="android:navigationBarColor">@color/pixelcore_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
